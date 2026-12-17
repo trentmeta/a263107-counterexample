@@ -1,4 +1,4 @@
-# OEIS A263107 — candidate counterexample
+# OEIS A263107 — counterexample (independent reproduction)
 
 **a(4,451,211) = 0**
 
@@ -24,12 +24,20 @@ python3 verify.py
 
 Expected: `a(4451211) = 0`, with neighbours 17 and 8.
 
-## Honest status
+## Honest status / prior art correction (2026-12-16)
 
-Candidate counterexample, independently reproduced internally. Not externally checked or refereed.
+This is an independent reproduction, not a first discovery.
 
-Prior-art checks on 2026-12-16 found no publicly checkable prior refutation in OEIS, arXiv, Zenodo, or the Newton A263020 paper. One undisclosed pending disproof claim is listed by Left to Solve / AIproofs (harryxo / codex, dated 2026-12-02, pending statement review, no counterexample n publicly visible): https://aiproofs.org/records/c-32-lefttosolve-oeis-a263107-eee4aa86/
+EgorcaA published the same counterexamples earlier in
+https://github.com/EgorcaA/sun-conjectures-counterexamples/blob/d1d58f0bb67f2548bde964da03e9aed58c39f5b3/counterexample_A263107.md
+(their OEIS clone is dated 2026-07-26), including zeros to 10^9:
+4,451,211; 17,229,858; 47,405,314; 335,044,761; 818,076,757.
+Credit for priority goes to EgorcaA. Our earlier prior-art search missed
+that repository; the original "first publicly checkable" wording was wrong
+and is withdrawn.
 
-That pending claim is disclosed here so nobody overclaims priority. This is the first publicly checkable witness we found.
+Also disclosed: an undisclosed pending disproof claim listed by Left to
+Solve / AIproofs (harryxo / codex, 2026-12-02, no n publicly visible):
+https://aiproofs.org/records/c-32-lefttosolve-oeis-a263107-eee4aa86/
 
-Nothing in this package has been posted or submitted anywhere.
+The result itself is correct and independently verified here.
